@@ -1,0 +1,10 @@
+Close,Volume,score,confidence,reasons,raw_score,ticker,interval_used
+944.5999756,0,55.2,49,Trend bullish (+5.0); Momentum (+0.1),5.17,SBIN.NS,5m
+1485.199951,0,49.5,29,Trend bearish (-0.4); Negative momentum (-0.1),-0.49,RELIANCE.NS,5m
+989.4000244,0,49,37,Trend bearish (-1.0); Momentum (+0.1),-0.98,HDFCBANK.NS,5m
+2114.100098,0,49,37,Trend bearish (-1.1); Momentum (+0.1),-0.99,KOTAKBANK.NS,5m
+1226.800049,0,48.7,37,Trend bearish (-1.4); Momentum (+0.1),-1.34,AXISBANK.NS,5m
+1474.699951,0,48.3,36,Trend bearish (-1.8); Momentum (+0.0),-1.75,INFY.NS,5m
+3957.899902,0,48.3,36,Trend bearish (-1.8); Momentum (+0.0),-1.73,LT.NS,5m
+1341,0,48.1,28,Trend bearish (-1.8); Negative momentum (-0.0),-1.85,ICICIBANK.NS,5m
+3007.600098,0,47.1,36,Trend bearish (-2.9); Momentum (+0.0),-2.87,TCS.NS,5m
